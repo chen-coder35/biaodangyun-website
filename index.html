@@ -255,6 +255,12 @@ body{font-family:var(--bdy-zh)}
 .bdy-offerings{padding:clamp(48px,7vw,100px) 0;background:#fdf3f8;color:#001137}
 .bdy-offerings h2{margin-bottom:24px}
 .bdy-offer-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
+.bdy-product-gallery{margin:32px 0}
+.bdy-poster-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+.bdy-poster-grid a{display:block;border-radius:8px;overflow:hidden}
+.bdy-poster-grid img{display:block;width:100%;height:auto}
+.bdy-poster-grid a:focus-visible{outline:3px solid #4a00c8;outline-offset:4px}
+@media(max-width:640px){.bdy-poster-grid{grid-template-columns:1fr}}
 .bdy-offer,.bdy-beta{padding:24px;background:#fff;border:1px solid #e3d6ef;border-radius:14px;scroll-margin-top:100px}
 .bdy-beta{margin-top:18px;background:#f2eaff}
 .bdy-offer a,.bdy-contact-options a{text-decoration:underline;text-underline-offset:3px}
@@ -1957,6 +1963,14 @@ body{font-family:var(--bdy-zh)}
   <a href="mailto:19324671415@163.com?subject=%E6%A0%87%E6%A1%A3%E4%BA%91%E5%AE%98%E7%BD%91%E5%92%A8%E8%AF%A2%EF%BD%9C%E8%B5%84%E8%B4%A8%E5%88%86%E6%9E%90%E4%B8%8E%E8%A1%A5%E9%BD%90">邮件咨询 / Email us</a>
 </article>
     </div>
+    <section class="bdy-product-gallery" aria-labelledby="product-gallery-heading">
+      <h3 id="product-gallery-heading">电力投标助手实拍<span class="copy-en bdy-en">Power Bidding Assistant Screenshots</span></h3>
+      <div class="bdy-poster-grid">
+        <a href="wp-content/uploads/2026/11/bid-assistant-poster-discover.webp"><img src="wp-content/uploads/2026/11/bid-assistant-poster-discover.webp" alt="查看标讯追踪大图 / View tender tracking poster" width="960" height="1280" loading="lazy"></a>
+        <a href="wp-content/uploads/2026/11/bid-assistant-poster-evaluate.webp"><img src="wp-content/uploads/2026/11/bid-assistant-poster-evaluate.webp" alt="查看项目研判大图 / View tender evaluation poster" width="960" height="1280" loading="lazy"></a>
+        <a href="wp-content/uploads/2026/11/bid-assistant-poster-ai.webp"><img src="wp-content/uploads/2026/11/bid-assistant-poster-ai.webp" alt="查看 AI 标策助手大图（内测） / View AI bidding assistant poster (beta)" width="960" height="1280" loading="lazy"></a>
+      </div>
+    </section>
     <div id="beta" class="bdy-beta" aria-labelledby="beta-heading" role="region">
       <h3 id="beta-heading">电力投标助手 · 网页内测<span class="copy-en bdy-en">Power Bidding Assistant Web Beta</span></h3>
       <p>AI 问答仅向已开通账号的内测用户开放。网页安全登录入口准备中。<span class="copy-en bdy-en">AI Q&amp;A is available to approved beta accounts. Secure web sign-in is being prepared.</span></p>

@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#001137"/><stop offset=".55" stop-color="#111F49"/><stop offset="1" stop-color="#2B0A66"/></linearGradient>
+    <linearGradient id="card" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#fff" stop-opacity=".13"/><stop offset="1" stop-color="#fff" stop-opacity=".04"/></linearGradient>
+    <filter id="glow"><feGaussianBlur stdDeviation="55"/></filter>
+  </defs>
+  <rect width="1200" height="800" rx="20" fill="url(#bg)"/>
+  <circle cx="1060" cy="120" r="210" fill="#4A00F8" opacity=".55" filter="url(#glow)"/>
+  <circle cx="90" cy="690" r="210" fill="#C344C7" opacity=".35" filter="url(#glow)"/>
+  <g fill="none" stroke="#fff" stroke-opacity=".06"><path d="M0 160H1200M0 320H1200M0 480H1200M0 640H1200"/><path d="M200 0V800M400 0V800M600 0V800M800 0V800M1000 0V800"/></g>
+  <text x="72" y="86" fill="#FFE61E" font-family="Arial,sans-serif" font-size="16" font-weight="700" letter-spacing="4">DATA → DECISION</text>
+  <text x="72" y="140" fill="#fff" font-family="'Microsoft YaHei',sans-serif" font-size="38" font-weight="700">让分散的招投标数据，成为可用的决策依据</text>
+  <g transform="translate(72 210)">
+    <rect width="1056" height="440" rx="28" fill="url(#card)" stroke="#fff" stroke-opacity=".16"/>
+    <g font-family="'Microsoft YaHei',sans-serif">
+      <g transform="translate(40 42)"><rect width="280" height="200" rx="18" fill="#fff" fill-opacity=".07"/><text x="24" y="38" fill="#fff" fill-opacity=".55" font-size="14">01 · 多源采集</text><text x="24" y="85" fill="#fff" font-size="24" font-weight="700">标讯与公开数据</text><g fill="#4A00F8"><rect x="24" y="118" width="50" height="44" rx="8"/><rect x="84" y="118" width="50" height="44" rx="8"/><rect x="144" y="118" width="50" height="44" rx="8"/></g><g stroke="#FFE61E" stroke-width="4" stroke-linecap="round"><path d="M35 149H63M95 139H123M155 144H183"/></g></g>
+      <g transform="translate(388 42)"><rect width="280" height="200" rx="18" fill="#fff" fill-opacity=".07"/><text x="24" y="38" fill="#fff" fill-opacity=".55" font-size="14">02 · 深度治理</text><text x="24" y="85" fill="#fff" font-size="24" font-weight="700">结构化与标准化</text><g fill="none" stroke="#C344C7" stroke-width="5"><circle cx="62" cy="145" r="25"/><circle cx="140" cy="145" r="25"/><circle cx="218" cy="145" r="25"/><path d="M87 145H115M165 145H193"/></g><g fill="#FFE61E"><circle cx="62" cy="145" r="6"/><circle cx="140" cy="145" r="6"/><circle cx="218" cy="145" r="6"/></g></g>
+      <g transform="translate(736 42)"><rect width="280" height="200" rx="18" fill="#fff" fill-opacity=".07"/><text x="24" y="38" fill="#fff" fill-opacity=".55" font-size="14">03 · 决策应用</text><text x="24" y="85" fill="#fff" font-size="24" font-weight="700">情报、分析与 API</text><rect x="24" y="115" width="232" height="14" rx="7" fill="#fff" fill-opacity=".12"/><rect x="24" y="115" width="188" height="14" rx="7" fill="#FFE61E"/><rect x="24" y="147" width="232" height="8" rx="4" fill="#fff" fill-opacity=".14"/><rect x="24" y="147" width="150" height="8" rx="4" fill="#4A00F8"/></g>
+      <path d="M331 142H380M679 142H728" stroke="#FFE61E" stroke-width="3" stroke-linecap="round"/><path d="M369 133L380 142L369 151M717 133L728 142L717 151" fill="none" stroke="#FFE61E" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+      <rect x="40" y="292" width="976" height="106" rx="18" fill="#001137" fill-opacity=".55"/>
+      <circle cx="84" cy="345" r="25" fill="#4A00F8"/><path d="M73 345L81 353L95 336" fill="none" stroke="#fff" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+      <text x="128" y="337" fill="#fff" font-size="19" font-weight="700">可解释的投标建议</text><text x="128" y="367" fill="#fff" fill-opacity=".6" font-size="15">从评分项、客观指标到历史中标记录，每一步判断都有数据来源。</text>
+      <rect x="824" y="319" width="162" height="50" rx="10" fill="#FFE61E"/><text x="861" y="351" fill="#001137" font-size="17" font-weight="700">形成行动清单</text>
+    </g>
+  </g>
+  <text x="72" y="720" fill="#fff" fill-opacity=".48" font-family="Arial,sans-serif" font-size="14" letter-spacing="3">GOVERNED DATA. CLEAR EVIDENCE. BETTER BIDDING.</text>
+</svg>
